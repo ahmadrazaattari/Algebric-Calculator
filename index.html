@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALGEBRIC CALCULATOR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-theme="dark">
+    <div id="cursor-dot"></div>
+    <div id="cursor-aura"></div>
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="container">
+        <header>
+            <div class="logo">ALGEBRA CALCULATOR</div>
+            <button class="theme-toggle" id="theme-btn">PHASE_SHIFT</button>
+        </header>
+
+        <div class="controls">
+            <div class="input-group"><label>Switch_Operation</label>
+                <select id="op-selector">
+                    <optgroup label="Foundation">
+                        <option value="add">ADD (+)</option>
+                        <option value="subtract">SUBTRACT (-)</option>
+                        <option value="multiply">MULTIPLY (*)</option>
+                        <option value="divide">DIVIDE (/)</option>
+                    </optgroup>
+                    <optgroup label="Calculus & Power">
+                        <option value="power">POWER (^)</option>
+                        <option value="factorial">FACTORIAL (!)</option>
+                        <option value="exp">EXPONENTIAL (e^)</option>
+                    </optgroup>
+                    <optgroup label="Logic & Financial">
+                        <option value="and">BITWISE AND</option>
+                        <option value="xor">BITWISE XOR</option>
+                        <option value="interest">COMPOUND INT.</option>
+                    </optgroup>
+                </select>
+            </div>
+            <div class="input-group"><label>Origin_Val</label><input type="number" id="input-start" value="5"></div>
+            <div class="input-group"><label>Bound_Val</label><input type="number" id="input-end" value="10"></div>
+            <div class="input-group"><label>Iter_Limit</label><input type="number" id="input-limit" value="10"></div>
+            <button id="btn-run">INITIALIZING</button>
+        </div>
+
+        <div id="output-grid" class="grid"></div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="apps.mjs"></script>
+</body>
+
+</html>
